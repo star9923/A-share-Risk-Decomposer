@@ -1,0 +1,13 @@
+{
+  "name": "a-share-risk-decomposer",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "web:dev": "pnpm --filter web dev",
+    "web:lint": "pnpm --filter web lint"
+  }
+}
+

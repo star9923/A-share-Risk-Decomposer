@@ -1,0 +1,4 @@
+# Core replay universe used by local batch-ingestion tests and examples.
+600001
+600002
+600003

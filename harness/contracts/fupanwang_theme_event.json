@@ -1,0 +1,18 @@
+{
+  "contract_version": "v0",
+  "source": "fupanwang",
+  "kind": "theme_event",
+  "symbol": "600001",
+  "as_of_date": "2026-06-19",
+  "payload": {
+    "source_url": "https://600001.fupanwang.com/",
+    "hot_topics": ["低空经济", "军工信息化", "国产替代"],
+    "limit_up_reasons": ["板块异动带动，盘中快速拉升"],
+    "fresh_catalysts": ["行业政策催化在当日盘面扩散"],
+    "sector_limit_up_count": 6,
+    "sector_leader_count": 3,
+    "theme_heat_score": 91.0,
+    "fundamental_warnings": ["收入增速尚未验证题材预期"]
+  }
+}
+

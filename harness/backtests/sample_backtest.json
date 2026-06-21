@@ -1,0 +1,38 @@
+{
+  "name": "core-risk-scenarios",
+  "signal_version": "v0",
+  "holding_windows": [3, 5],
+  "cases": [
+    {
+      "scenario_file": "../scenarios/rebound_outflow.json",
+      "future_closes": [
+        {"date": "2026-06-22", "open": 12.8, "close": 12.6, "high": 12.9, "low": 12.4, "volume_hands": 460000},
+        {"date": "2026-06-23", "open": 12.6, "close": 12.2, "high": 12.7, "low": 12.1, "volume_hands": 455000},
+        {"date": "2026-06-24", "open": 12.2, "close": 11.9, "high": 12.3, "low": 11.8, "volume_hands": 470000},
+        {"date": "2026-06-25", "open": 11.9, "close": 12.0, "high": 12.2, "low": 11.7, "volume_hands": 430000},
+        {"date": "2026-06-26", "open": 12.0, "close": 11.7, "high": 12.1, "low": 11.6, "volume_hands": 420000}
+      ]
+    },
+    {
+      "scenario_file": "../scenarios/high_turnover_distribution.json",
+      "future_closes": [
+        {"date": "2026-06-22", "open": 25.3, "close": 24.8, "high": 25.4, "low": 24.6, "volume_hands": 960000},
+        {"date": "2026-06-23", "open": 24.8, "close": 24.1, "high": 24.9, "low": 23.9, "volume_hands": 920000},
+        {"date": "2026-06-24", "open": 24.0, "close": 23.6, "high": 24.2, "low": 23.3, "volume_hands": 850000},
+        {"date": "2026-06-25", "open": 23.7, "close": 23.2, "high": 23.9, "low": 23.0, "volume_hands": 810000},
+        {"date": "2026-06-26", "open": 23.1, "close": 22.8, "high": 23.3, "low": 22.6, "volume_hands": 780000}
+      ]
+    },
+    {
+      "scenario_file": "../scenarios/trend_damage_shrink.json",
+      "future_closes": [
+        {"date": "2026-06-22", "open": 8.6, "close": 8.5, "high": 8.7, "low": 8.4, "volume_hands": 270000},
+        {"date": "2026-06-23", "open": 8.5, "close": 8.3, "high": 8.6, "low": 8.2, "volume_hands": 260000},
+        {"date": "2026-06-24", "open": 8.3, "close": 8.2, "high": 8.4, "low": 8.1, "volume_hands": 250000},
+        {"date": "2026-06-25", "open": 8.2, "close": 8.4, "high": 8.5, "low": 8.1, "volume_hands": 280000},
+        {"date": "2026-06-26", "open": 8.4, "close": 8.1, "high": 8.5, "low": 8.0, "volume_hands": 300000}
+      ]
+    }
+  ]
+}
+

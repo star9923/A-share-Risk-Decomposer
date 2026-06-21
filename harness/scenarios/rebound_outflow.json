@@ -1,0 +1,47 @@
+{
+  "symbol": "600001",
+  "as_of_date": "2026-06-19",
+  "quote": {
+    "name": "样例反弹票",
+    "code": "600001",
+    "price": 12.9,
+    "prev_close": 12.5,
+    "turnover_rate_pct": 6.8,
+    "amount_wan": 186000.0
+  },
+  "capital": {
+    "main_net_inflow_wan": -5200.0,
+    "large_order_net_wan": -1800.0,
+    "flow_streak_days": -3
+  },
+  "logic": {
+    "catalyst_freshness": "stale",
+    "sector_resonance": "weak",
+    "fundamentals_state": "stable",
+    "theme_hotness": "warm"
+  },
+  "research_note": "题材还在讲，但别因为怕踏空就追。",
+  "kline_days": [
+    {"date": "2026-05-25", "open": 15.6, "close": 15.4, "high": 15.8, "low": 15.1, "volume_hands": 560000},
+    {"date": "2026-05-26", "open": 15.3, "close": 14.9, "high": 15.4, "low": 14.8, "volume_hands": 540000},
+    {"date": "2026-05-27", "open": 14.8, "close": 14.3, "high": 15.0, "low": 14.1, "volume_hands": 520000},
+    {"date": "2026-05-28", "open": 14.2, "close": 13.7, "high": 14.3, "low": 13.5, "volume_hands": 500000},
+    {"date": "2026-05-29", "open": 13.6, "close": 13.0, "high": 13.8, "low": 12.8, "volume_hands": 490000},
+    {"date": "2026-06-01", "open": 13.0, "close": 12.4, "high": 13.1, "low": 12.2, "volume_hands": 470000},
+    {"date": "2026-06-02", "open": 12.4, "close": 11.8, "high": 12.5, "low": 11.6, "volume_hands": 450000},
+    {"date": "2026-06-03", "open": 11.8, "close": 10.9, "high": 11.9, "low": 10.8, "volume_hands": 430000},
+    {"date": "2026-06-04", "open": 10.9, "close": 10.5, "high": 11.0, "low": 10.2, "volume_hands": 410000},
+    {"date": "2026-06-05", "open": 10.5, "close": 10.3, "high": 10.6, "low": 10.1, "volume_hands": 390000},
+    {"date": "2026-06-08", "open": 10.4, "close": 10.6, "high": 10.8, "low": 10.3, "volume_hands": 405000},
+    {"date": "2026-06-09", "open": 10.7, "close": 10.9, "high": 11.0, "low": 10.6, "volume_hands": 420000},
+    {"date": "2026-06-10", "open": 10.9, "close": 11.1, "high": 11.3, "low": 10.8, "volume_hands": 435000},
+    {"date": "2026-06-11", "open": 11.1, "close": 11.4, "high": 11.5, "low": 11.0, "volume_hands": 440000},
+    {"date": "2026-06-12", "open": 11.4, "close": 11.7, "high": 11.8, "low": 11.3, "volume_hands": 445000},
+    {"date": "2026-06-15", "open": 11.7, "close": 12.0, "high": 12.1, "low": 11.6, "volume_hands": 450000},
+    {"date": "2026-06-16", "open": 12.0, "close": 12.2, "high": 12.3, "low": 11.9, "volume_hands": 455000},
+    {"date": "2026-06-17", "open": 12.2, "close": 12.4, "high": 12.5, "low": 12.1, "volume_hands": 460000},
+    {"date": "2026-06-18", "open": 12.4, "close": 12.5, "high": 12.7, "low": 12.3, "volume_hands": 470000},
+    {"date": "2026-06-19", "open": 12.5, "close": 12.9, "high": 13.0, "low": 12.4, "volume_hands": 475000}
+  ]
+}
+

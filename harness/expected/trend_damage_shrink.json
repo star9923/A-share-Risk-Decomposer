@@ -1,0 +1,12 @@
+{
+  "classification": "下跌中继",
+  "must_include_flags": [
+    "趋势破坏 + 缩量阴跌 + 无承接",
+    "没有新催化 + 靠故事续命"
+  ],
+  "must_include_narrative": [
+    "下跌中继",
+    "被套"
+  ]
+}
+

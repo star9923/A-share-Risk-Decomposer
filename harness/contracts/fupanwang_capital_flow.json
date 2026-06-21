@@ -1,0 +1,15 @@
+{
+  "contract_version": "v0",
+  "source": "fupanwang",
+  "kind": "capital_flow",
+  "symbol": "600001",
+  "as_of_date": "2026-06-19",
+  "payload": {
+    "source_url": "https://600001.fupanwang.com/",
+    "main_net_amount_wan": -6800.0,
+    "large_order_amount_wan": -2300.0,
+    "buy_sell_ratio": 0.82,
+    "flow_streak_days": -4
+  }
+}
+

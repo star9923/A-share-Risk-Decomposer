@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "a-share-risk-decomposer"
+version = "0.1.0"
+description = "Local-first A-share risk decomposition workbench"
+requires-python = ">=3.9"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+]
+
+[project.scripts]
+a-share-risk = "a_share_risk_cli.main:main"
+a-share-risk-decomposer = "a_share_risk_cli.main:main"
+
+[project.optional-dependencies]
+dev = [
+  "httpx>=0.28.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools]
+packages = [
+  "a_share_risk_adapters",
+  "a_share_risk_api",
+  "a_share_risk_cli",
+  "a_share_risk_domain",
+  "a_share_risk_llm",
+  "a_share_risk_reports",
+  "a_share_risk_rules",
+]
+
+[tool.setuptools.package-dir]
+a_share_risk_adapters = "packages/adapters/src/a_share_risk_adapters"
+a_share_risk_api = "apps/api/src/a_share_risk_api"
+a_share_risk_cli = "packages/cli/src/a_share_risk_cli"
+a_share_risk_domain = "packages/domain/src/a_share_risk_domain"
+a_share_risk_llm = "packages/llm/src/a_share_risk_llm"
+a_share_risk_reports = "packages/reports/src/a_share_risk_reports"
+a_share_risk_rules = "packages/rules/src/a_share_risk_rules"
